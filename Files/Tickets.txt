@@ -1,0 +1,10 @@
+----------------------------------------
+----------------------------------------
+----------------------------------------
+Ticket Booker Name : sathish
+Number of Tickets : 3
+Total Price : 750.0
+BUS111 - EcoRide
+From Vellore to Chennai
+Starts at 09:00, Reach at 11:30
+----------------------------------------
